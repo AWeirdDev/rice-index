@@ -1,0 +1,80 @@
+﻿rank,country,country_slug,iso_alpha2,iso_alpha3,price_usd_per_kg
+1,Japan,Japan,JP,JPN,5.39
+2,USA,USA,US,USA,4.60
+3,Serbia,Serbia,RS,SRB,4.15
+4,South Korea,South-Korea,KR,KOR,3.85
+5,Italy,Italy,IT,ITA,3.84
+6,Switzerland,Switzerland,CH,CHE,3.49
+7,Lithuania,Lithuania,LT,LTU,3.29
+8,Israel,Israel,IL,ISR,3.25
+9,Kazakhstan,Kazakhstan,KZ,KAZ,3.09
+10,Malaysia,Malaysia,MY,MYS,3.03
+11,Canada,Canada,CA,CAN,2.95
+12,Sweden,Sweden,SE,SWE,2.93
+13,Slovakia,Slovakia,SK,SVK,2.85
+14,Germany,Germany,DE,DEU,2.85
+15,Uruguay,Uruguay,UY,URY,2.76
+16,Hungary,Hungary,HU,HUN,2.73
+17,Norway,Norway,NO,NOR,2.71
+18,New Zealand,New-Zealand,NZ,NZL,2.69
+19,Latvia,Latvia,LV,LVA,2.64
+20,Saudi Arabia,Saudi-Arabia,SA,SAU,2.64
+21,Tunisia,Tunisia,TN,TUN,2.64
+22,Costa Rica,Costa-Rica,CR,CRI,2.62
+23,Netherlands,Netherlands,NL,NLD,2.53
+24,Finland,Finland,FI,FIN,2.53
+25,Ghana,Ghana,GH,GHA,2.53
+26,Cameroon,Cameroon,CM,CMR,2.51
+27,UA Emirates,United-Arab-Emirates,AE,ARE,2.45
+28,Greece,Greece,GR,GRC,2.42
+29,Jordan,Jordan,JO,JOR,2.26
+30,Chile,Chile,CL,CHL,2.21
+31,Sri Lanka,Sri-Lanka,LK,LKA,2.19
+32,Australia,Australia,AU,AUS,2.12
+33,Puerto Rico,Puerto-Rico,PR,PRI,2.05
+34,Ivory Coast,Ivory-Coast,CI,CIV,2.04
+35,Ukraine,Ukraine,UA,UKR,2.03
+36,Guatemala,Guatemala,GT,GTM,2.03
+37,Domin. Rep.,Dominican-Republic,DO,DOM,2.03
+38,Russia,Russia,RU,RUS,2.02
+39,Slovenia,Slovenia,SI,SVN,1.98
+40,France,France,FR,FRA,1.98
+41,Belgium,Belgium,BE,BEL,1.98
+42,Morocco,Morocco,MA,MAR,1.95
+43,Spain,Spain,ES,ESP,1.87
+44,Portugal,Portugal,PT,PRT,1.87
+45,Austria,Austria,AT,AUT,1.87
+46,Hong Kong,Hong-Kong,HK,HKG,1.86
+47,Uganda,Uganda,UG,UGA,1.83
+48,Azerbaijan,Azerbaijan,AZ,AZE,1.82
+49,Kenya,Kenya,KE,KEN,1.81
+50,Czechia,Czech-Republic,CZ,CZE,1.79
+51,Denmark,Denmark,DK,DNK,1.76
+52,Croatia,Croatia,HR,HRV,1.76
+53,Nigeria,Nigeria,NG,NGA,1.72
+54,UK,United-Kingdom,GB,GBR,1.71
+55,Romania,Romania,RO,ROU,1.69
+56,Peru,Peru,PE,PER,1.67
+57,Poland,Poland,PL,POL,1.62
+58,India,India,IN,IND,1.62
+59,Mexico,Mexico,MX,MEX,1.53
+60,Zambia,Zambia,ZM,ZMB,1.52
+61,Turkey,Turkey,TR,TUR,1.48
+62,South Africa,South-Africa,ZA,ZAF,1.48
+63,Tanzania,Tanzania,TZ,TZA,1.42
+64,Bolivia,Bolivia,BO,BOL,1.34
+65,Ireland,Ireland,IE,IRL,1.32
+66,Philippines,Philippines,PH,PHL,1.31
+67,Kuwait,Kuwait,KW,KWT,1.28
+68,China,China,CN,CHN,1.26
+69,Brazil,Brazil,BR,BRA,1.24
+70,Ecuador,Ecuador,EC,ECU,1.20
+71,Colombia,Colombia,CO,COL,1.20
+72,Singapore,Singapore,SG,SGP,1.16
+73,Vietnam,Vietnam,VN,VNM,1.11
+74,Thailand,Thailand,TH,THA,1.03
+75,Pakistan,Pakistan,PK,PAK,0.96
+76,Paraguay,Paraguay,PY,PRY,0.89
+77,Indonesia,Indonesia,ID,IDN,0.81
+78,Egypt,Egypt,EG,EGY,0.79
+79,Bangladesh,Bangladesh,BD,BGD,0.60
